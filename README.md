@@ -1,6 +1,6 @@
 [![make.fun · u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2](https://make.fun/badge/u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2.svg)](https://make.fun/bounty/u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2)
-[![make.fun rank](https://make.fun/badge/u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2/stevewhy404/u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2/rank.svg)](https://make.fun/bounty/u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2/leaderboard)
-[![make.fun reward](https://make.fun/badge/u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2/stevewhy404/u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2/reward.svg)](https://make.fun/bounty/u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2)
+[![make.fun rank](https://make.fun/badge/u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2/stevewhy404/worst-excuse-for-missing-the-9am-917b1ed2/rank.svg)](https://make.fun/bounty/u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2/leaderboard)
+[![make.fun reward](https://make.fun/badge/u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2/stevewhy404/worst-excuse-for-missing-the-9am-917b1ed2/reward.svg)](https://make.fun/bounty/u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2)
 
 # Worst Excuse for Missing the 9AM Standup
 
